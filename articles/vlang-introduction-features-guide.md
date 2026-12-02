@@ -4,6 +4,7 @@ emoji: "🦕"
 type: "tech"
 topics: ["vlang", "プログラミング", "入門"]
 published: true
+published_at: "2026-12-03 01:04"
 ---
 
 V言語（V / Vlang）は、簡潔な構文を持つ、静的型付け・コンパイル方式のプログラミング言語です。通常のビルドではCコードを生成し、Cコンパイラを通して実行ファイルを作ります。[^overview]
